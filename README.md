@@ -40,6 +40,17 @@ README.md
 - Saving study history
 - Hosting the app online
 
+## Screenshots of User Interface
+<img width="1920" height="1080" alt="Screenshot (27)" src="https://github.com/user-attachments/assets/d24a1421-3702-4af1-b088-515845fbd5af" />
+
+<img width="1920" height="1080" alt="Screenshot (28)" src="https://github.com/user-attachments/assets/79fb34e0-8a37-4a53-8d1f-c7e8fdd88282" />
+
+<img width="1920" height="1080" alt="Screenshot (29)" src="https://github.com/user-attachments/assets/4e77ef42-adec-4df7-8889-7ea7bc770756" />
+
+<img width="1920" height="1080" alt="Screenshot (30)" src="https://github.com/user-attachments/assets/e8627d1c-78f2-4e2e-ae1b-822979db79c5" />
+
+<img width="1920" height="1080" alt="Screenshot (31)" src="https://github.com/user-attachments/assets/fcafe495-d255-4a32-aa7e-a726bf405716" />
+
 ## Built by
 Mansi Gour
 BTech CSE 2nd year 
