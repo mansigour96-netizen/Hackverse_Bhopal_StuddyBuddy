@@ -3,6 +3,8 @@
 An AI Learning Buddy built for HackVerse 2026 (JNCT, powered by MLH and Google Gemini), under the **Learning Buddy** theme.
 It turns a student's notes into study material, in the language they choose.
 
+https://hackversebhopalstuddybuddy-lnvjuvhaxqtumj2fcthk3t.streamlit.app/
+
 ## Features
 - Study tools: Summary, Key Terms, Important Questions and Cheat Sheet
 - Choose a study level: School, College or Exam revision
